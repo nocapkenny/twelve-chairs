@@ -346,6 +346,7 @@ body {
 .members .container {
   display: flex;
   flex-direction: column;
+  position: relative;
 }
 
 .members__head {
@@ -353,6 +354,7 @@ body {
   align-items: center;
   gap: 24px;
   margin-bottom: 60px;
+  min-height: 65px;
 }
 
 .members__title {
@@ -367,9 +369,11 @@ body {
   align-items: center;
   gap: 14px;
   flex-shrink: 0;
-  align-self: flex-end;
-  margin-top: -104px;
-  margin-bottom: 60px;
+  position: absolute;
+  top: 33px;
+  right: 20px;
+  transform: translateY(-50%);
+  margin: 0;
 }
 
 .members__button {
@@ -658,8 +662,7 @@ body {
   }
 
   .members__controls {
-    margin-top: -88px;
-    margin-bottom: 44px;
+    right: 20px;
   }
 
   .footer {
@@ -924,6 +927,7 @@ body {
   .members__head {
     align-items: flex-start;
     margin-bottom: 28px;
+    min-height: 0;
   }
 
   .members__title {
@@ -932,6 +936,8 @@ body {
   }
 
   .members__controls {
+    position: static;
+    transform: none;
     align-self: center;
     justify-content: center;
     margin-top: 28px;
